@@ -9,7 +9,7 @@ SQL
 repositories link :https://github.com/ayushjivani082/SQL_final-project/tree/9a13bb8ba0f1ea3717f387d50ebd1f6bc85605cb/SQL_final%20project
 
 
-video link:
+video link:https://drive.google.com/file/d/1ZmrbITjWe9KSRyMHSgpOW5AGucB4kBVe/view?usp=drive_link
 
 # 🎓 University Course Management System
 
