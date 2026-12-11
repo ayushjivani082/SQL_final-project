@@ -1,7 +1,6 @@
 CREATE DATABASE University_Course_Management;
 USE University_Course_Management;
 
--- 1. Create tables
 CREATE TABLE Departments (
     DepartmentID INT PRIMARY KEY,
     DepartmentName VARCHAR(100) NOT NULL
@@ -222,7 +221,6 @@ SELECT EnrollmentID, StudentID, CourseID, EnrollmentDate,
 FROM Enrollments;
 
 -- QUERY 16: Label students Senior or Junior based on enrollment date.
--- More than 4 years before today's date = Senior; otherwise = Junior.
 SELECT StudentID, FirstName, LastName, EnrollmentDate,
        CASE
            WHEN EnrollmentDate < DATE_SUB(CURDATE(), INTERVAL 4 YEAR)
